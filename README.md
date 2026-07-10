@@ -113,7 +113,7 @@ Smart-Ecommerce/
 ### Clone Repository
 
 ```bash
-git clone <repository-url>
+https://github.com/banturishika16-del/Smart-E-Commerce-Web-Application.git
 ```
 
 ### Install Backend Dependencies
