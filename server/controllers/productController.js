@@ -72,6 +72,7 @@ const getProductById = (req, res) => {
     });
 
 };
+
 const updateProduct = (req, res) => {
 
     const { id } = req.params;
